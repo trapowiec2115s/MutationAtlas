@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+!data/raw/manifest.json
+web/node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+*.part
+.env
+.env.*
+.DS_Store
+Thumbs.db
