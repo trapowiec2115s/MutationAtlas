@@ -1,0 +1,73 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "assay": "BRCA1_HUMAN_Findlay_2018",
+      "spearman_pipeline": 0.5795808172043022,
+      "spearman_pandas": 0.5795808172043022,
+      "spearman_manual": 0.5795808172043022,
+      "max_abs_diff_D": 0.0,
+      "max_abs_diff_residue_median": 0.0,
+      "moran_full_pipeline": -0.011501234534576915,
+      "moran_full_esda": -0.011501234534576913,
+      "moran_long_pipeline": -0.03469515504823564,
+      "moran_long_esda": -0.034695155048235636,
+      "n_variants_json_vs_csv": [
+        1837,
+        1837
+      ],
+      "pass": true
+    },
+    {
+      "assay": "PTEN_HUMAN_Mighell_2018",
+      "spearman_pipeline": 0.5394837864260371,
+      "spearman_pandas": 0.5394837864260371,
+      "spearman_manual": 0.539483786426037,
+      "max_abs_diff_D": 0.0,
+      "max_abs_diff_residue_median": 0.0,
+      "moran_full_pipeline": 0.17544752263842275,
+      "moran_full_esda": 0.17544752263842278,
+      "moran_long_pipeline": 0.19625831737740293,
+      "moran_long_esda": 0.19625831737740287,
+      "n_variants_json_vs_csv": [
+        7260,
+        7260
+      ],
+      "pass": true
+    },
+    {
+      "assay": "MSH2_HUMAN_Jia_2020",
+      "spearman_pipeline": 0.41570320803291017,
+      "spearman_pandas": 0.41570320803291017,
+      "spearman_manual": 0.4157032080329101,
+      "max_abs_diff_D": 0.0,
+      "max_abs_diff_residue_median": 0.0,
+      "moran_full_pipeline": 0.14614445107968232,
+      "moran_full_esda": 0.14614445107968224,
+      "moran_long_pipeline": 0.11105562813413433,
+      "moran_long_esda": 0.11105562813413437,
+      "n_variants_json_vs_csv": [
+        16749,
+        16749
+      ],
+      "pass": true
+    },
+    {
+      "assay": "PTEN_HUMAN_Matreyek_2021",
+      "spearman_pipeline": 0.47694717450868673,
+      "spearman_pandas": 0.47694717450868673,
+      "spearman_manual": 0.47694717450868673,
+      "max_abs_diff_D": 0.0,
+      "max_abs_diff_residue_median": 0.0,
+      "moran_full_pipeline": 0.27390771669581815,
+      "moran_full_esda": 0.27390771669581815,
+      "moran_long_pipeline": 0.2841041805567512,
+      "moran_long_esda": 0.2841041805567512,
+      "n_variants_json_vs_csv": [
+        5083,
+        5083
+      ],
+      "pass": true
+    }
+  ]
+}

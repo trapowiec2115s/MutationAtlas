@@ -1,0 +1,686 @@
+% references.bib -- MutationAtlas literature review
+% Every @article/@inproceedings entry below was checked against the Crossref REST API
+% (https://api.crossref.org/works/<DOI>) on 2026-11-27: title, author list, venue, year
+% (and volume/pages where Crossref provides them) were copied from the Crossref record.
+% Long consortium author lists are truncated with "and others" (as in the Crossref record order).
+% Entries of type "preprint" are NOT peer reviewed; they are flagged in the note field.
+% Dataset/web entries without a Crossref DOI are marked "URL accessed 2026-11-27".
+
+% ---------------------------------------------------------------------------
+% Core tools and datasets
+% ---------------------------------------------------------------------------
+
+% verified via Crossref 2026-11-27
+@article{cheng2023alphamissense,
+  author  = {Cheng, Jun and Novati, Guido and Pan, Joshua and Bycroft, Clare and {\v{Z}}emgulyt{\.e}, Akvil{\.e} and Applebaum, Taylor and Pritzel, Alexander and Wong, Lai Hong and Zielinski, Michal and Sargeant, Tobias and Schneider, Rosalia G. and Senior, Andrew W. and Jumper, John and Hassabis, Demis and Kohli, Pushmeet and Avsec, {\v{Z}}iga},
+  title   = {Accurate proteome-wide missense variant effect prediction with {AlphaMissense}},
+  journal = {Science},
+  year    = {2023},
+  volume  = {381},
+  number  = {6664},
+  pages   = {eadg7492},
+  doi     = {10.1126/science.adg7492},
+  url     = {https://doi.org/10.1126/science.adg7492}
+}
+
+% verified via DataCite API (Zenodo DOI, not a Crossref record) 2026-11-27
+@misc{cheng2023alphamissense_data,
+  author       = {Cheng, Jun and Novati, Guido and Pan, Joshua and Bycroft, Clare and {\v{Z}}emgulyt{\.e}, Akvil{\.e} and others},
+  title        = {Predictions for {AlphaMissense}},
+  year         = {2023},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.8208688},
+  url          = {https://doi.org/10.5281/zenodo.8208688},
+  note         = {Dataset. Record the exact file/version used in the Methods.}
+}
+
+% verified via Crossref 2026-11-27
+@article{findlay2018brca1,
+  author  = {Findlay, Gregory M. and Daza, Riza M. and Martin, Beth and Zhang, Melissa D. and Leith, Anh P. and Gasperini, Molly and Janizek, Joseph D. and Huang, Xingfan and Starita, Lea M. and Shendure, Jay},
+  title   = {Accurate classification of {BRCA1} variants with saturation genome editing},
+  journal = {Nature},
+  year    = {2018},
+  volume  = {562},
+  number  = {7726},
+  pages   = {217--222},
+  doi     = {10.1038/s41586-018-0461-z},
+  url     = {https://doi.org/10.1038/s41586-018-0461-z}
+}
+
+% verified via Crossref 2026-11-27
+@article{mighell2018pten,
+  author  = {Mighell, Taylor L. and Evans-Dutson, Sara and O'Roak, Brian J.},
+  title   = {A Saturation Mutagenesis Approach to Understanding {PTEN} Lipid Phosphatase Activity and Genotype-Phenotype Relationships},
+  journal = {The American Journal of Human Genetics},
+  year    = {2018},
+  volume  = {102},
+  number  = {5},
+  pages   = {943--955},
+  doi     = {10.1016/j.ajhg.2018.03.018},
+  url     = {https://doi.org/10.1016/j.ajhg.2018.03.018}
+}
+
+% verified via Crossref 2026-11-27
+@article{matreyek2021pten,
+  author  = {Matreyek, Kenneth A. and Stephany, Jason J. and Ahler, Ethan and Fowler, Douglas M.},
+  title   = {Integrating thousands of {PTEN} variant activity and abundance measurements reveals variant subgroups and new dominant negatives in cancers},
+  journal = {Genome Medicine},
+  year    = {2021},
+  volume  = {13},
+  number  = {1},
+  pages   = {165},
+  doi     = {10.1186/s13073-021-00984-x},
+  url     = {https://doi.org/10.1186/s13073-021-00984-x}
+}
+
+% verified via Crossref 2026-11-27
+@article{jia2021msh2,
+  author  = {Jia, Xiaoyan and Burugula, Bala Bharathi and Chen, Victor and Lemons, Rosemary M. and Jayakody, Sajini and Maksutova, Mariam and Kitzman, Jacob O.},
+  title   = {Massively parallel functional testing of {MSH2} missense variants conferring {Lynch} syndrome risk},
+  journal = {The American Journal of Human Genetics},
+  year    = {2021},
+  volume  = {108},
+  number  = {1},
+  pages   = {163--175},
+  doi     = {10.1016/j.ajhg.2020.12.003},
+  url     = {https://doi.org/10.1016/j.ajhg.2020.12.003}
+}
+
+% verified via Crossref 2026-11-27 (NeurIPS 2023 Datasets and Benchmarks; Crossref record of the proceedings)
+@inproceedings{notin2023proteingym,
+  author    = {Notin, Pascal and Kollasch, Aaron and Ritter, Daniel and van Niekerk, Lood and Paul, Steffanie and Spinner, Han and Rollins, Nathan and Shaw, Ada and Orenbuch, Rose and Weitzman, Ruben and Frazer, Jonathan and Dias, Mafalda and Franceschi, Dinko and Gal, Yarin and Marks, Debora},
+  title     = {{ProteinGym}: Large-Scale Benchmarks for Protein Fitness Prediction and Design},
+  booktitle = {Advances in Neural Information Processing Systems 36 (NeurIPS 2023)},
+  year      = {2023},
+  pages     = {64331--64379},
+  doi       = {10.52202/075280-2810},
+  url       = {https://doi.org/10.52202/075280-2810},
+  note      = {bioRxiv version: doi:10.1101/2023.12.07.570727 (also verified via Crossref 2026-11-27)}
+}
+
+% URL accessed 2026-11-27 (no DOI for the dataset release; cite the paper above as the primary reference)
+@misc{proteingym_data,
+  author       = {{OATML-Markslab}},
+  title        = {{ProteinGym} benchmark data (DMS substitution assays), release v1.3},
+  howpublished = {\url{https://proteingym.org} and \url{https://github.com/OATML-Markslab/ProteinGym}},
+  year         = {2026},
+  note         = {Accessed 2026-11-27. Release number taken from the project design; confirm against the downloaded archive.}
+}
+
+% verified via Crossref 2026-11-27
+@article{jumper2021alphafold,
+  author  = {Jumper, John and Evans, Richard and Pritzel, Alexander and Green, Tim and Figurnov, Michael and Ronneberger, Olaf and Tunyasuvunakool, Kathryn and Bates, Russ and {\v{Z}}{\'\i}dek, Augustin and Potapenko, Anna and others},
+  title   = {Highly accurate protein structure prediction with {AlphaFold}},
+  journal = {Nature},
+  year    = {2021},
+  volume  = {596},
+  number  = {7873},
+  pages   = {583--589},
+  doi     = {10.1038/s41586-021-03819-2},
+  url     = {https://doi.org/10.1038/s41586-021-03819-2}
+}
+
+% verified via Crossref 2026-11-27
+@article{tunyasuvunakool2021human,
+  author  = {Tunyasuvunakool, Kathryn and Adler, Jonas and Wu, Zachary and Green, Tim and Zielinski, Michal and {\v{Z}}{\'\i}dek, Augustin and others},
+  title   = {Highly accurate protein structure prediction for the human proteome},
+  journal = {Nature},
+  year    = {2021},
+  volume  = {596},
+  number  = {7873},
+  pages   = {590--596},
+  doi     = {10.1038/s41586-021-03828-1},
+  url     = {https://doi.org/10.1038/s41586-021-03828-1}
+}
+
+% verified via Crossref 2026-11-27
+@article{varadi2022afdb,
+  author  = {Varadi, Mihaly and Anyango, Stephen and Deshpande, Mandar and Nair, Sreenath and Natassia, Cindy and Yordanova, Galabina and Yuan, David and Stroe, Oana and Wood, Gemma and Laydon, Agata and others},
+  title   = {{AlphaFold} Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models},
+  journal = {Nucleic Acids Research},
+  year    = {2022},
+  volume  = {50},
+  number  = {D1},
+  pages   = {D439--D444},
+  doi     = {10.1093/nar/gkab1061},
+  url     = {https://doi.org/10.1093/nar/gkab1061}
+}
+
+% verified via Crossref 2026-11-27
+@article{varadi2024afdb,
+  author  = {Varadi, Mihaly and Bertoni, Damian and Magana, Paulyna and Paramval, Urmila and Pidruchna, Ivanna and Radhakrishnan, Malarvizhi and Tsenkov, Maxim and Nair, Sreenath and Mirdita, Milot and Yeo, Jingi and others},
+  title   = {{AlphaFold} Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences},
+  journal = {Nucleic Acids Research},
+  year    = {2024},
+  volume  = {52},
+  number  = {D1},
+  pages   = {D368--D375},
+  doi     = {10.1093/nar/gkad1011},
+  url     = {https://doi.org/10.1093/nar/gkad1011}
+}
+
+% URL accessed 2026-11-27
+@misc{afdb_web,
+  author       = {{EMBL-EBI and Google DeepMind}},
+  title        = {{AlphaFold} Protein Structure Database},
+  howpublished = {\url{https://alphafold.ebi.ac.uk}},
+  year         = {2026},
+  note         = {Accessed 2026-11-27. Record model version and UniProt accessions (BRCA1 P38398, PTEN P60484, MSH2 P43246) in Methods.}
+}
+
+% verified via Crossref 2026-11-27
+@article{uniprot2025,
+  author  = {{The UniProt Consortium} and Bateman, Alex and Martin, Maria-Jesus and Orchard, Sandra and Magrane, Michele and others},
+  title   = {{UniProt}: the Universal Protein Knowledgebase in 2025},
+  journal = {Nucleic Acids Research},
+  year    = {2025},
+  volume  = {53},
+  number  = {D1},
+  pages   = {D609--D617},
+  doi     = {10.1093/nar/gkae1010},
+  url     = {https://doi.org/10.1093/nar/gkae1010}
+}
+
+% URL accessed 2026-11-27
+@misc{uniprot_web,
+  author       = {{The UniProt Consortium}},
+  title        = {{UniProt} Knowledgebase},
+  howpublished = {\url{https://www.uniprot.org}},
+  year         = {2026},
+  note         = {Accessed 2026-11-27. Record the UniProt release used for domain annotations.}
+}
+
+% ---------------------------------------------------------------------------
+% DMS / MAVE background
+% ---------------------------------------------------------------------------
+
+% verified via Crossref 2026-11-27
+@article{fowler2014dms,
+  author  = {Fowler, Douglas M. and Fields, Stanley},
+  title   = {Deep mutational scanning: a new style of protein science},
+  journal = {Nature Methods},
+  year    = {2014},
+  volume  = {11},
+  number  = {8},
+  pages   = {801--807},
+  doi     = {10.1038/nmeth.3027},
+  url     = {https://doi.org/10.1038/nmeth.3027}
+}
+
+% verified via Crossref 2026-11-27
+@article{weile2018mave,
+  author  = {Weile, Jochen and Roth, Frederick P.},
+  title   = {Multiplexed assays of variant effects contribute to a growing genotype--phenotype atlas},
+  journal = {Human Genetics},
+  year    = {2018},
+  volume  = {137},
+  number  = {9},
+  pages   = {665--678},
+  doi     = {10.1007/s00439-018-1916-x},
+  url     = {https://doi.org/10.1007/s00439-018-1916-x}
+}
+
+% verified via Crossref 2026-11-27
+@article{esposito2019mavedb,
+  author  = {Esposito, Daniel and Weile, Jochen and Shendure, Jay and Starita, Lea M. and Papenfuss, Anthony T. and Roth, Frederick P. and Fowler, Douglas M. and Rubin, Alan F.},
+  title   = {{MaveDB}: an open-source platform to distribute and interpret data from multiplexed assays of variant effect},
+  journal = {Genome Biology},
+  year    = {2019},
+  volume  = {20},
+  number  = {1},
+  pages   = {223},
+  doi     = {10.1186/s13059-019-1845-6},
+  url     = {https://doi.org/10.1186/s13059-019-1845-6}
+}
+
+% verified via Crossref 2026-11-27
+@article{rubin2025mavedb,
+  author  = {Rubin, Alan F. and Stone, Jeremy and Bianchi, Aisha Haley and Capodanno, Benjamin J. and Da, Estelle Y. and Dias, Mafalda and others},
+  title   = {{MaveDB} 2024: a curated community database with over seven million variant effects from multiplexed functional assays},
+  journal = {Genome Biology},
+  year    = {2025},
+  volume  = {26},
+  number  = {1},
+  pages   = {13},
+  doi     = {10.1186/s13059-025-03476-y},
+  url     = {https://doi.org/10.1186/s13059-025-03476-y}
+}
+
+% verified via Crossref 2026-11-27
+@article{fowler2023ave,
+  author  = {Fowler, Douglas M. and Adams, David J. and Gloyn, Anna L. and Hahn, William C. and Marks, Debora S. and Muffley, Lara A. and Neal, James T. and Roth, Frederick P. and Rubin, Alan F. and Starita, Lea M. and Hurles, Matthew E.},
+  title   = {An {Atlas of Variant Effects} to understand the genome at nucleotide resolution},
+  journal = {Genome Biology},
+  year    = {2023},
+  volume  = {24},
+  number  = {1},
+  pages   = {147},
+  doi     = {10.1186/s13059-023-02986-x},
+  url     = {https://doi.org/10.1186/s13059-023-02986-x}
+}
+
+% ---------------------------------------------------------------------------
+% Benchmarking VEPs against DMS / MAVE; VEP-MAVE discordance
+% ---------------------------------------------------------------------------
+
+% verified via Crossref 2026-11-27
+@article{gray2018quantitative,
+  author  = {Gray, Vanessa E. and Hause, Ronald J. and Luebeck, Jens and Shendure, Jay and Fowler, Douglas M.},
+  title   = {Quantitative Missense Variant Effect Prediction Using Large-Scale Mutagenesis Data},
+  journal = {Cell Systems},
+  year    = {2018},
+  volume  = {6},
+  number  = {1},
+  pages   = {116--124.e3},
+  doi     = {10.1016/j.cels.2017.11.003},
+  url     = {https://doi.org/10.1016/j.cels.2017.11.003}
+}
+
+% verified via Crossref 2026-11-27
+@article{livesey2020dms,
+  author  = {Livesey, Benjamin J. and Marsh, Joseph A.},
+  title   = {Using deep mutational scanning to benchmark variant effect predictors and identify disease mutations},
+  journal = {Molecular Systems Biology},
+  year    = {2020},
+  volume  = {16},
+  number  = {7},
+  pages   = {MSB199380},
+  doi     = {10.15252/msb.20199380},
+  url     = {https://doi.org/10.15252/msb.20199380}
+}
+
+% verified via Crossref 2026-11-27
+@article{livesey2023dms,
+  author  = {Livesey, Benjamin J. and Marsh, Joseph A.},
+  title   = {Updated benchmarking of variant effect predictors using deep mutational scanning},
+  journal = {Molecular Systems Biology},
+  year    = {2023},
+  volume  = {19},
+  number  = {8},
+  pages   = {MSB202211474},
+  doi     = {10.15252/msb.202211474},
+  url     = {https://doi.org/10.15252/msb.202211474}
+}
+
+% verified via Crossref 2026-11-27
+@article{livesey2025genomebiol,
+  author  = {Livesey, Benjamin J. and Marsh, Joseph A.},
+  title   = {Variant effect predictor correlation with functional assays is reflective of clinical classification performance},
+  journal = {Genome Biology},
+  year    = {2025},
+  volume  = {26},
+  number  = {1},
+  pages   = {104},
+  doi     = {10.1186/s13059-025-03575-w},
+  url     = {https://doi.org/10.1186/s13059-025-03575-w}
+}
+
+% verified via Crossref 2026-11-27 (published version; preprint doi:10.1101/2025.07.31.667868)
+@article{livesey2026agree,
+  author  = {Livesey, Benjamin J. and Marsh, Joseph A.},
+  title   = {Why variant effect predictors and multiplexed assays agree and disagree},
+  journal = {Nature Communications},
+  year    = {2026},
+  volume  = {17},
+  number  = {1},
+  pages   = {10295},
+  doi     = {10.1038/s41467-026-77211-x},
+  url     = {https://doi.org/10.1038/s41467-026-77211-x}
+}
+
+% verified via Crossref 2026-11-27 -- PREPRINT (v1 used AlphaMissense among 5 VEPs; the published
+% Nature Communications version uses a different set of 10 VEPs and does not include AlphaMissense)
+@misc{livesey2025agree_preprint,
+  author       = {Livesey, Benjamin J. and Marsh, Joseph A.},
+  title        = {Why variant effect predictors and multiplexed assays agree and disagree},
+  year         = {2025},
+  howpublished = {bioRxiv preprint},
+  doi          = {10.1101/2025.07.31.667868},
+  url          = {https://doi.org/10.1101/2025.07.31.667868},
+  note         = {Preprint (v1); superseded by livesey2026agree}
+}
+
+% verified via Crossref 2026-11-27 -- PREPRINT
+@misc{jonsson2026disagreement,
+  author       = {Jonsson, Nicolas F. and Marsh, Joseph A. and Lindorff-Larsen, Kresten},
+  title        = {Disagreement among variant effect predictors guides experimental prioritization of target proteins},
+  year         = {2026},
+  howpublished = {bioRxiv preprint},
+  doi          = {10.64898/2026.03.18.712765},
+  url          = {https://doi.org/10.64898/2026.03.18.712765},
+  note         = {Preprint, not peer reviewed}
+}
+
+% verified via Crossref 2026-11-27
+@article{frazer2021eve,
+  author  = {Frazer, Jonathan and Notin, Pascal and Dias, Mafalda and Gomez, Aidan and Min, Joseph K. and Brock, Kelly and Gal, Yarin and Marks, Debora S.},
+  title   = {Disease variant prediction with deep generative models of evolutionary data},
+  journal = {Nature},
+  year    = {2021},
+  volume  = {599},
+  number  = {7883},
+  pages   = {91--95},
+  doi     = {10.1038/s41586-021-04043-8},
+  url     = {https://doi.org/10.1038/s41586-021-04043-8}
+}
+
+% verified via Crossref 2026-11-27
+@article{cagiada2023functional,
+  author  = {Cagiada, Matteo and Bottaro, Sandro and Lindemose, S{\o}ren and Schenstr{\o}m, Signe M. and Stein, Amelie and Hartmann-Petersen, Rasmus and Lindorff-Larsen, Kresten},
+  title   = {Discovering functionally important sites in proteins},
+  journal = {Nature Communications},
+  year    = {2023},
+  volume  = {14},
+  number  = {1},
+  pages   = {4175},
+  doi     = {10.1038/s41467-023-39909-0},
+  url     = {https://doi.org/10.1038/s41467-023-39909-0}
+}
+
+% ---------------------------------------------------------------------------
+% Independent AlphaMissense evaluations
+% ---------------------------------------------------------------------------
+
+% verified via Crossref 2026-11-27 -- PREPRINT
+@misc{ljungdahl2023alphamissense,
+  author       = {Ljungdahl, Alicia and Kohani, Sayeh and Page, Nicholas F. and Wells, Eloise S. and Wigdor, Emilie M. and Dong, Shan and Sanders, Stephan J.},
+  title        = {{AlphaMissense} is better correlated with functional assays of missense impact than earlier prediction algorithms},
+  year         = {2023},
+  howpublished = {bioRxiv preprint},
+  doi          = {10.1101/2023.10.24.562294},
+  url          = {https://doi.org/10.1101/2023.10.24.562294},
+  note         = {Preprint, not peer reviewed (no journal version found 2026-11-27)}
+}
+
+% verified via Crossref 2026-11-27
+@article{tordai2024alphamissense,
+  author  = {Tordai, Hedvig and Torres, Odalys and Csepi, M{\'a}t{\'e} and Pad{\'a}nyi, Rita and Luk{\'a}cs, Gergely L. and Heged{\H{u}}s, Tam{\'a}s},
+  title   = {Analysis of {AlphaMissense} data in different protein groups and structural context},
+  journal = {Scientific Data},
+  year    = {2024},
+  volume  = {11},
+  number  = {1},
+  pages   = {495},
+  doi     = {10.1038/s41597-024-03327-8},
+  url     = {https://doi.org/10.1038/s41597-024-03327-8}
+}
+
+% verified via Crossref 2026-11-27
+@article{mcdonald2024cftr,
+  author  = {McDonald, Eli Fritz and Oliver, Kathryn E. and Schlebach, Jonathan P. and Meiler, Jens and Plate, Lars},
+  title   = {Benchmarking {AlphaMissense} pathogenicity predictions against cystic fibrosis variants},
+  journal = {PLOS ONE},
+  year    = {2024},
+  volume  = {19},
+  number  = {1},
+  pages   = {e0297560},
+  doi     = {10.1371/journal.pone.0297560},
+  url     = {https://doi.org/10.1371/journal.pone.0297560}
+}
+
+% verified via Crossref 2026-11-27
+@article{luppino2025disorder,
+  author  = {Luppino, Federica and Lenz, Swantje and Chow, Chi Fung Willis and Toth-Petroczy, Agnes},
+  title   = {Deep learning tools predict variants in disordered regions with lower sensitivity},
+  journal = {BMC Genomics},
+  year    = {2025},
+  volume  = {26},
+  number  = {1},
+  pages   = {367},
+  doi     = {10.1186/s12864-025-11534-9},
+  url     = {https://doi.org/10.1186/s12864-025-11534-9}
+}
+
+% verified via Crossref 2026-11-27 -- PREPRINT
+@misc{fawzy2025idp,
+  author       = {Fawzy, Mohamed and Marsh, Joseph A.},
+  title        = {Assessing variant effect predictors and disease mechanisms in intrinsically disordered proteins},
+  year         = {2025},
+  howpublished = {bioRxiv preprint},
+  doi          = {10.1101/2025.04.01.646619},
+  url          = {https://doi.org/10.1101/2025.04.01.646619},
+  note         = {Preprint, not peer reviewed; content not read in full}
+}
+
+% verified via Crossref 2026-11-27
+@article{yazaki2025ddr,
+  author  = {Yazaki, Shu and Pei, Xin and Powell, Simon and Khan, Atif and Setton, Jeremy and Riaz, Nadeem},
+  title   = {{AlphaMissense} for Identifying Pathogenic Missense Mutations in {DNA} Damage Repair Genes in Cancer},
+  journal = {JCO Precision Oncology},
+  year    = {2025},
+  number  = {9},
+  pages   = {e2400908},
+  doi     = {10.1200/PO-24-00908},
+  url     = {https://doi.org/10.1200/PO-24-00908}
+}
+
+% verified via Crossref 2026-11-27
+@article{ramadane2025brca1,
+  author  = {Ramadane-Morchadi, Lobna and Rotenberg, Nitsan and Esteban-S{\'a}nchez, Ada and Fortuno, Cristina and G{\'o}mez-Sanz, Alicia and Varga, Matthew J. and Chamberlin, Adam and Richardson, Marcy E. and Michailidou, Kyriaki and P{\'e}rez-Segura, Pedro and Spurdle, Amanda B. and de la Hoya, Miguel},
+  title   = {{ACMG/AMP} interpretation of {BRCA1} missense variants: Structure-informed scores add evidence strength granularity to the {PP3/BP4} computational evidence},
+  journal = {The American Journal of Human Genetics},
+  year    = {2025},
+  volume  = {112},
+  number  = {5},
+  pages   = {993--1002},
+  doi     = {10.1016/j.ajhg.2024.12.011},
+  url     = {https://doi.org/10.1016/j.ajhg.2024.12.011}
+}
+
+% verified via Crossref 2026-11-27
+@article{molotkov2024missense,
+  author  = {Molotkov, Ivan and Mardis, Elaine R. and Artomov, Mykyta},
+  title   = {Making sense of missense: challenges and opportunities in variant pathogenicity prediction},
+  journal = {Disease Models \& Mechanisms},
+  year    = {2024},
+  volume  = {17},
+  number  = {12},
+  pages   = {dmm052218},
+  doi     = {10.1242/dmm.052218},
+  url     = {https://doi.org/10.1242/dmm.052218}
+}
+
+% ---------------------------------------------------------------------------
+% Clinical interpretation frameworks (ACMG/AMP, ClinGen)
+% ---------------------------------------------------------------------------
+
+% verified via Crossref 2026-11-27
+@article{richards2015acmg,
+  author  = {Richards, Sue and Aziz, Nazneen and Bale, Sherri and Bick, David and Das, Soma and Gastier-Foster, Julie and Grody, Wayne W. and Hegde, Madhuri and Lyon, Elaine and Spector, Elaine and Voelkerding, Karl and Rehm, Heidi L.},
+  title   = {Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the {American College of Medical Genetics and Genomics} and the {Association for Molecular Pathology}},
+  journal = {Genetics in Medicine},
+  year    = {2015},
+  volume  = {17},
+  number  = {5},
+  pages   = {405--424},
+  doi     = {10.1038/gim.2015.30},
+  url     = {https://doi.org/10.1038/gim.2015.30}
+}
+
+% verified via Crossref 2026-11-27
+@article{pejaver2022calibration,
+  author  = {Pejaver, Vikas and Byrne, Alicia B. and Feng, Bing-Jian and Pagel, Kymberleigh A. and Mooney, Sean D. and Karchin, Rachel and O'Donnell-Luria, Anne and Harrison, Steven M. and Tavtigian, Sean V. and Greenblatt, Marc S. and Biesecker, Leslie G. and Radivojac, Predrag and Brenner, Steven E. and others},
+  title   = {Calibration of computational tools for missense variant pathogenicity classification and {ClinGen} recommendations for {PP3/BP4} criteria},
+  journal = {The American Journal of Human Genetics},
+  year    = {2022},
+  volume  = {109},
+  number  = {12},
+  pages   = {2163--2177},
+  doi     = {10.1016/j.ajhg.2022.10.013},
+  url     = {https://doi.org/10.1016/j.ajhg.2022.10.013}
+}
+
+% verified via Crossref 2026-11-27
+@article{stenton2024evidence,
+  author  = {Stenton, Sarah L. and Pejaver, Vikas and Bergquist, Timothy and Biesecker, Leslie G. and Byrne, Alicia B. and Nadeau, Emily A. W. and Greenblatt, Marc S. and Harrison, Steven M. and Tavtigian, Sean V. and Radivojac, Predrag and Brenner, Steven E. and O'Donnell-Luria, Anne and others},
+  title   = {Assessment of the evidence yield for the calibrated {PP3/BP4} computational recommendations},
+  journal = {Genetics in Medicine},
+  year    = {2024},
+  volume  = {26},
+  number  = {11},
+  pages   = {101213},
+  doi     = {10.1016/j.gim.2024.101213},
+  url     = {https://doi.org/10.1016/j.gim.2024.101213}
+}
+
+% verified via Crossref 2026-11-27
+@article{bergquist2025calibration,
+  author  = {Bergquist, Timothy and Stenton, Sarah L. and Nadeau, Emily A. W. and Byrne, Alicia B. and Greenblatt, Marc S. and Harrison, Steven M. and Tavtigian, Sean V. and O'Donnell-Luria, Anne and Biesecker, Leslie G. and Radivojac, Predrag and Brenner, Steven E. and Pejaver, Vikas and others},
+  title   = {Calibration of additional computational tools expands {ClinGen} recommendation options for variant classification with {PP3/BP4} criteria},
+  journal = {Genetics in Medicine},
+  year    = {2025},
+  volume  = {27},
+  number  = {6},
+  pages   = {101402},
+  doi     = {10.1016/j.gim.2025.101402},
+  url     = {https://doi.org/10.1016/j.gim.2025.101402}
+}
+
+% verified via Crossref 2026-11-27
+@article{brnich2020ps3,
+  author  = {Brnich, Sarah E. and Abou Tayoun, Ahmad N. and Couch, Fergus J. and Cutting, Garry R. and Greenblatt, Marc S. and Heinen, Christopher D. and Kanavy, Dona M. and Luo, Xi and McNulty, Shannon M. and Starita, Lea M. and Tavtigian, Sean V. and Wright, Matt W. and Harrison, Steven M. and Biesecker, Leslie G. and Berg, Jonathan S. and {Clinical Genome Resource Sequence Variant Interpretation Working Group}},
+  title   = {Recommendations for application of the functional evidence {PS3/BS3} criterion using the {ACMG/AMP} sequence variant interpretation framework},
+  journal = {Genome Medicine},
+  year    = {2020},
+  volume  = {12},
+  number  = {1},
+  pages   = {3},
+  doi     = {10.1186/s13073-019-0690-2},
+  url     = {https://doi.org/10.1186/s13073-019-0690-2}
+}
+
+% ---------------------------------------------------------------------------
+% 3D spatial clustering of variants; structural determinants
+% ---------------------------------------------------------------------------
+
+% verified via Crossref 2026-11-27
+@article{kamburov2015clumps,
+  author  = {Kamburov, Atanas and Lawrence, Michael S. and Polak, Paz and Leshchiner, Ignaty and Lage, Kasper and Golub, Todd R. and Lander, Eric S. and Getz, Gad},
+  title   = {Comprehensive assessment of cancer missense mutation clustering in protein structures},
+  journal = {Proceedings of the National Academy of Sciences},
+  year    = {2015},
+  volume  = {112},
+  number  = {40},
+  doi     = {10.1073/pnas.1516373112},
+  url     = {https://doi.org/10.1073/pnas.1516373112}
+}
+
+% verified via Crossref 2026-11-27
+@article{tokheim2016hotmaps,
+  author  = {Tokheim, Collin and Bhattacharya, Rohit and Niknafs, Noushin and Gygax, Derek M. and Kim, Rick and Ryan, Michael and Masica, David L. and Karchin, Rachel},
+  title   = {Exome-Scale Discovery of Hotspot Mutation Regions in Human Cancer Using {3D} Protein Structure},
+  journal = {Cancer Research},
+  year    = {2016},
+  volume  = {76},
+  number  = {13},
+  pages   = {3719--3731},
+  doi     = {10.1158/0008-5472.CAN-15-3190},
+  url     = {https://doi.org/10.1158/0008-5472.CAN-15-3190}
+}
+
+% verified via Crossref 2026-11-27
+@article{meyer2016mutation3d,
+  author  = {Meyer, Michael J. and Lapcevic, Ryan and Romero, Alfonso E. and Yoon, Mark and Das, Jishnu and Beltr{\'a}n, Juan Felipe and Mort, Matthew and Stenson, Peter D. and Cooper, David N. and Paccanaro, Alberto and Yu, Haiyuan},
+  title   = {{mutation3D}: Cancer Gene Prediction Through Atomic Clustering of Coding Variants in the Structural Proteome},
+  journal = {Human Mutation},
+  year    = {2016},
+  volume  = {37},
+  number  = {5},
+  pages   = {447--456},
+  doi     = {10.1002/humu.22963},
+  url     = {https://doi.org/10.1002/humu.22963}
+}
+
+% verified via Crossref 2026-11-27
+@article{gerasimavicius2022lof,
+  author  = {Gerasimavicius, Lukas and Livesey, Benjamin J. and Marsh, Joseph A.},
+  title   = {Loss-of-function, gain-of-function and dominant-negative mutations have profoundly different effects on protein structure},
+  journal = {Nature Communications},
+  year    = {2022},
+  volume  = {13},
+  number  = {1},
+  pages   = {3895},
+  doi     = {10.1038/s41467-022-31686-6},
+  url     = {https://doi.org/10.1038/s41467-022-31686-6}
+}
+
+% verified via Crossref 2026-11-27
+@article{iqbal2020positions,
+  author  = {Iqbal, Sumaiya and P{\'e}rez-Palma, Eduardo and Jespersen, Jakob B. and May, Patrick and Hoksza, David and Heyne, Henrike O. and others},
+  title   = {Comprehensive characterization of amino acid positions in protein structures reveals molecular effect of missense variants},
+  journal = {Proceedings of the National Academy of Sciences},
+  year    = {2020},
+  volume  = {117},
+  number  = {45},
+  pages   = {28201--28211},
+  doi     = {10.1073/pnas.2002660117},
+  url     = {https://doi.org/10.1073/pnas.2002660117}
+}
+
+% verified via Crossref 2026-11-27
+@article{vanderflier2024enzyme,
+  author  = {van der Flier, Floris and Estell, Dave and Pricelius, Sina and Dankmeyer, Lydia and van Stigt Thans, Sander and Mulder, Harm and Otsuka, Rei and Goedegebuur, Frits and Lammerts, Laurens and Staphorst, Diego and van Dijk, Aalt D. J. and de Ridder, Dick and Redestig, Henning},
+  title   = {Enzyme structure correlates with variant effect predictability},
+  journal = {Computational and Structural Biotechnology Journal},
+  year    = {2024},
+  volume  = {23},
+  pages   = {3489--3497},
+  doi     = {10.1016/j.csbj.2024.09.007},
+  url     = {https://doi.org/10.1016/j.csbj.2024.09.007}
+}
+
+% verified via Crossref 2026-11-27
+@article{ruff2021alphafold,
+  author  = {Ruff, Kiersten M. and Pappu, Rohit V.},
+  title   = {{AlphaFold} and Implications for Intrinsically Disordered Proteins},
+  journal = {Journal of Molecular Biology},
+  year    = {2021},
+  volume  = {433},
+  number  = {20},
+  pages   = {167208},
+  doi     = {10.1016/j.jmb.2021.167208},
+  url     = {https://doi.org/10.1016/j.jmb.2021.167208}
+}
+
+% ---------------------------------------------------------------------------
+% Spatial statistics
+% ---------------------------------------------------------------------------
+
+% verified via Crossref 2026-11-27
+@article{moran1950notes,
+  author  = {Moran, P. A. P.},
+  title   = {Notes on Continuous Stochastic Phenomena},
+  journal = {Biometrika},
+  year    = {1950},
+  volume  = {37},
+  number  = {1-2},
+  pages   = {17--23},
+  doi     = {10.1093/biomet/37.1-2.17},
+  url     = {https://doi.org/10.1093/biomet/37.1-2.17}
+}
+
+% verified via Crossref 2026-11-27
+@article{anselin1995lisa,
+  author  = {Anselin, Luc},
+  title   = {Local Indicators of Spatial Association---{LISA}},
+  journal = {Geographical Analysis},
+  year    = {1995},
+  volume  = {27},
+  number  = {2},
+  pages   = {93--115},
+  doi     = {10.1111/j.1538-4632.1995.tb00338.x},
+  url     = {https://doi.org/10.1111/j.1538-4632.1995.tb00338.x}
+}
+
+% verified via Crossref 2026-11-27
+@article{nemoto2012lmic,
+  author  = {Nemoto, Wataru and Toh, Hiroyuki},
+  title   = {Functional region prediction with a set of appropriate homologous sequences--an index for sequence selection by integrating structure and sequence information with spatial statistics},
+  journal = {BMC Structural Biology},
+  year    = {2012},
+  volume  = {12},
+  number  = {1},
+  pages   = {11},
+  doi     = {10.1186/1472-6807-12-11},
+  url     = {https://doi.org/10.1186/1472-6807-12-11}
+}

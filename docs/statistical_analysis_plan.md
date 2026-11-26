@@ -104,4 +104,11 @@ Secondary assay (PTEN Matreyek 2021); all §7 sensitivities; signed disagreement
 - Independent re-implementation: Moran's I is recomputed with `esda`/`libpysal` and Spearman with a manual rank-Pearson implementation. Results must agree to numerical precision.
 
 ## 11. Deviations log
-_(none yet)_
+
+1. **2026-11-27 — post-hoc additions after seeing the primary results.** No pre-registered method was changed, and the H1/H2 tests and their outcomes are reported exactly as planned. Two analyses were *added* after the primary results and the literature review were available (`analysis/mutationatlas/posthoc.py`, `results/posthoc.json`):
+   (a) Moran's I on residuals of D_res after OLS on pLDDT and Cα contact number (a burial proxy).
+   (b) For PTEN, D_res centred on its UniProt-domain median.
+   Reason: D_res correlates with pLDDT, both pLDDT and burial are spatially autocorrelated, and PTEN domains differ, so the primary result could partly reflect these covariates. These analyses are **post hoc and exploratory**, have their own BH-FDR family, and must not be presented as confirmatory.
+2. **Not tested as planned:** BRCA1 sensitivity n_var ≥ 10 left fewer than 10 residues. Saturation genome editing reaches only SNV-accessible substitutions, so a residue has at most ~6–7 variants. This is reported as "not testable", not as a result.
+3. **Domain analysis for MSH2:** UniProtKB lists no Domain features for MSH2, only the region "Interaction with EXO1". The domain comparison therefore contrasts only that region with the unannotated remainder and is not a real domain analysis. Other domain sources (InterPro/Pfam) were not substituted, because the SAP specified UniProt.
+
