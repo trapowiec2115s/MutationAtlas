@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="981pt" height="376.695023pt" viewBox="0 0 981 376.695023" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-27T00:58:42.971912</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 376.695023 
+L 981 376.695023 
+L 981 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 155.6325 95.785236 
+L 327.2175 95.785236 
+Q 335.5875 95.785236 335.5875 94.137876 
+L 335.5875 62.014356 
+Q 335.5875 60.366996 327.2175 60.366996 
+L 155.6325 60.366996 
+Q 147.2625 60.366996 147.2625 62.014356 
+L 147.2625 94.137876 
+Q 147.2625 95.785236 155.6325 95.785236 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 155.6325 143.146836 
+L 327.2175 143.146836 
+Q 335.5875 143.146836 335.5875 141.499476 
+L 335.5875 109.375956 
+Q 335.5875 107.728596 327.2175 107.728596 
+L 155.6325 107.728596 
+Q 147.2625 107.728596 147.2625 109.375956 
+L 147.2625 141.499476 
+Q 147.2625 143.146836 155.6325 143.146836 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #fff4f0; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 155.6325 190.508436 
+L 327.2175 190.508436 
+Q 335.5875 190.508436 335.5875 188.861076 
+L 335.5875 156.737556 
+Q 335.5875 155.090196 327.2175 155.090196 
+L 155.6325 155.090196 
+Q 147.2625 155.090196 147.2625 156.737556 
+L 147.2625 188.861076 
+Q 147.2625 190.508436 155.6325 190.508436 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 155.6325 237.870036 
+L 327.2175 237.870036 
+Q 335.5875 237.870036 335.5875 236.222676 
+L 335.5875 204.099156 
+Q 335.5875 202.451796 327.2175 202.451796 
+L 155.6325 202.451796 
+Q 147.2625 202.451796 147.2625 204.099156 
+L 147.2625 236.222676 
+Q 147.2625 237.870036 155.6325 237.870036 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 155.6325 285.231636 
+L 327.2175 285.231636 
+Q 335.5875 285.231636 335.5875 283.584276 
+L 335.5875 251.460756 
+Q 335.5875 249.813396 327.2175 249.813396 
+L 155.6325 249.813396 
+Q 147.2625 249.813396 147.2625 251.460756 
+L 147.2625 283.584276 
+Q 147.2625 285.231636 155.6325 285.231636 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 364.8825 95.785236 
+L 536.4675 95.785236 
+Q 544.8375 95.785236 544.8375 94.137876 
+L 544.8375 62.014356 
+Q 544.8375 60.366996 536.4675 60.366996 
+L 364.8825 60.366996 
+Q 356.5125 60.366996 356.5125 62.014356 
+L 356.5125 94.137876 
+Q 356.5125 95.785236 364.8825 95.785236 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 364.8825 143.146836 
+L 536.4675 143.146836 
+Q 544.8375 143.146836 544.8375 141.499476 
+L 544.8375 109.375956 
+Q 544.8375 107.728596 536.4675 107.728596 
+L 364.8825 107.728596 
+Q 356.5125 107.728596 356.5125 109.375956 
+L 356.5125 141.499476 
+Q 356.5125 143.146836 364.8825 143.146836 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #fff4f0; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 364.8825 190.508436 
+L 536.4675 190.508436 
+Q 544.8375 190.508436 544.8375 188.861076 
+L 544.8375 156.737556 
+Q 544.8375 155.090196 536.4675 155.090196 
+L 364.8825 155.090196 
+Q 356.5125 155.090196 356.5125 156.737556 
+L 356.5125 188.861076 
+Q 356.5125 190.508436 364.8825 190.508436 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 364.8825 237.870036 
+L 536.4675 237.870036 
+Q 544.8375 237.870036 544.8375 236.222676 
+L 544.8375 204.099156 
+Q 544.8375 202.451796 536.4675 202.451796 
+L 364.8825 202.451796 
+Q 356.5125 202.451796 356.5125 204.099156 
+L 356.5125 236.222676 
+Q 356.5125 237.870036 364.8825 237.870036 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 364.8825 285.231636 
+L 536.4675 285.231636 
+Q 544.8375 285.231636 544.8375 283.584276 
+L 544.8375 251.460756 
+Q 544.8375 249.813396 536.4675 249.813396 
+L 364.8825 249.813396 
+Q 356.5125 249.813396 356.5125 251.460756 
+L 356.5125 283.584276 
+Q 356.5125 285.231636 364.8825 285.231636 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 574.1325 95.785236 
+L 745.7175 95.785236 
+Q 754.0875 95.785236 754.0875 94.137876 
+L 754.0875 62.014356 
+Q 754.0875 60.366996 745.7175 60.366996 
+L 574.1325 60.366996 
+Q 565.7625 60.366996 565.7625 62.014356 
+L 565.7625 94.137876 
+Q 565.7625 95.785236 574.1325 95.785236 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 574.1325 143.146836 
+L 745.7175 143.146836 
+Q 754.0875 143.146836 754.0875 141.499476 
+L 754.0875 109.375956 
+Q 754.0875 107.728596 745.7175 107.728596 
+L 574.1325 107.728596 
+Q 565.7625 107.728596 565.7625 109.375956 
+L 565.7625 141.499476 
+Q 565.7625 143.146836 574.1325 143.146836 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #fff4f0; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 574.1325 190.508436 
+L 745.7175 190.508436 
+Q 754.0875 190.508436 754.0875 188.861076 
+L 754.0875 156.737556 
+Q 754.0875 155.090196 745.7175 155.090196 
+L 574.1325 155.090196 
+Q 565.7625 155.090196 565.7625 156.737556 
+L 565.7625 188.861076 
+Q 565.7625 190.508436 574.1325 190.508436 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 574.1325 237.870036 
+L 745.7175 237.870036 
+Q 754.0875 237.870036 754.0875 236.222676 
+L 754.0875 204.099156 
+Q 754.0875 202.451796 745.7175 202.451796 
+L 574.1325 202.451796 
+Q 565.7625 202.451796 565.7625 204.099156 
+L 565.7625 236.222676 
+Q 565.7625 237.870036 574.1325 237.870036 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 574.1325 285.231636 
+L 745.7175 285.231636 
+Q 754.0875 285.231636 754.0875 283.584276 
+L 754.0875 251.460756 
+Q 754.0875 249.813396 745.7175 249.813396 
+L 574.1325 249.813396 
+Q 565.7625 249.813396 565.7625 251.460756 
+L 565.7625 283.584276 
+Q 565.7625 285.231636 574.1325 285.231636 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 783.3825 95.785236 
+L 954.9675 95.785236 
+Q 963.3375 95.785236 963.3375 94.137876 
+L 963.3375 62.014356 
+Q 963.3375 60.366996 954.9675 60.366996 
+L 783.3825 60.366996 
+Q 775.0125 60.366996 775.0125 62.014356 
+L 775.0125 94.137876 
+Q 775.0125 95.785236 783.3825 95.785236 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 783.3825 143.146836 
+L 954.9675 143.146836 
+Q 963.3375 143.146836 963.3375 141.499476 
+L 963.3375 109.375956 
+Q 963.3375 107.728596 954.9675 107.728596 
+L 783.3825 107.728596 
+Q 775.0125 107.728596 775.0125 109.375956 
+L 775.0125 141.499476 
+Q 775.0125 143.146836 783.3825 143.146836 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #fff4f0; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 783.3825 190.508436 
+L 954.9675 190.508436 
+Q 963.3375 190.508436 963.3375 188.861076 
+L 963.3375 156.737556 
+Q 963.3375 155.090196 954.9675 155.090196 
+L 783.3825 155.090196 
+Q 775.0125 155.090196 775.0125 156.737556 
+L 775.0125 188.861076 
+Q 775.0125 190.508436 783.3825 190.508436 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 783.3825 237.870036 
+L 954.9675 237.870036 
+Q 963.3375 237.870036 963.3375 236.222676 
+L 963.3375 204.099156 
+Q 963.3375 202.451796 954.9675 202.451796 
+L 783.3825 202.451796 
+Q 775.0125 202.451796 775.0125 204.099156 
+L 775.0125 236.222676 
+Q 775.0125 237.870036 783.3825 237.870036 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 783.3825 285.231636 
+L 954.9675 285.231636 
+Q 963.3375 285.231636 963.3375 283.584276 
+L 963.3375 251.460756 
+Q 963.3375 249.813396 954.9675 249.813396 
+L 783.3825 249.813396 
+Q 775.0125 249.813396 775.0125 251.460756 
+L 775.0125 283.584276 
+Q 775.0125 285.231636 783.3825 285.231636 
+z
+" clip-path="url(#p69b4f9b082)" style="fill: #f7f7f7; stroke: #bdbdbd; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #257de0" transform="translate(195.690219 28.127992)">BRCA1 · Findlay 2018</text>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #257de0" transform="translate(203.536625 37.25007)">(SGE, cell fitness)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(177.66075 75.829924)">ProteinGym rows (single substitutions)</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(217.553625 83.751729)">1,837 variants</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 241.425 97.785113 
+Q 241.425 101.962889 241.425 105.358041 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 243.125 101.958041 
+L 241.425 105.358041 
+L 239.725 101.958041 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(222.141141 123.191524)">Excluded: 0</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(167.811797 131.113329)">duplicates collapsed: 0; unmatched to AM: 0</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 241.425 145.146713 
+Q 241.425 149.324489 241.425 152.719641 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 243.125 149.319641 
+L 241.425 152.719641 
+L 239.725 149.319641 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(167.817469 170.553124)">Unique missense matched to AlphaMissense</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(193.173328 178.474929)">1,837 variants · 326 residues</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 241.425 192.508313 
+Q 241.425 196.686089 241.425 200.081241 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 243.125 196.681241 
+L 241.425 200.081241 
+L 239.725 196.681241 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(198.290391 217.914724)">Residues with ≥5 variants</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(220.191047 225.836529)">289 residues</text>
+   </g>
+   <g id="patch_25">
+    <path d="M 241.425 239.869913 
+Q 241.425 244.047689 241.425 247.442841 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 243.125 244.042841 
+L 241.425 247.442841 
+L 239.725 244.042841 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(209.434594 261.315422)">Primary spatial set:</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(193.736391 269.237227)">≥5 variants and pLDDT ≥ 70</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(193.173328 277.159031)">1,540 variants · 260 residues</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #f47230" transform="translate(407.841281 28.127992)">PTEN · Mighell 2018</text>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #f47230" transform="translate(391.691875 37.25007)">(lipid phosphatase activity)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(386.91075 75.829924)">ProteinGym rows (single substitutions)</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(426.803625 83.751729)">7,260 variants</text>
+   </g>
+   <g id="patch_26">
+    <path d="M 450.675 97.785113 
+Q 450.675 101.962889 450.675 105.358041 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 452.375 101.958041 
+L 450.675 105.358041 
+L 448.975 101.958041 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(431.391141 123.191524)">Excluded: 0</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(377.061797 131.113329)">duplicates collapsed: 0; unmatched to AM: 0</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 450.675 145.146713 
+Q 450.675 149.324489 450.675 152.719641 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 452.375 149.319641 
+L 450.675 152.719641 
+L 448.975 149.319641 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(377.067469 170.553124)">Unique missense matched to AlphaMissense</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(402.423328 178.474929)">7,260 variants · 403 residues</text>
+   </g>
+   <g id="patch_28">
+    <path d="M 450.675 192.508313 
+Q 450.675 196.686089 450.675 200.081241 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 452.375 196.681241 
+L 450.675 200.081241 
+L 448.975 196.681241 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(407.540391 217.914724)">Residues with ≥5 variants</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(429.441047 225.836529)">399 residues</text>
+   </g>
+   <g id="patch_29">
+    <path d="M 450.675 239.869913 
+Q 450.675 244.047689 450.675 247.442841 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 452.375 244.042841 
+L 450.675 247.442841 
+L 448.975 244.042841 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(418.684594 261.315422)">Primary spatial set:</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(402.986391 269.237227)">≥5 variants and pLDDT ≥ 70</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(402.423328 277.159031)">5,627 variants · 309 residues</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #00866b" transform="translate(626.314 28.127992)">MSH2 · Jia 2021</text>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #00866b" transform="translate(589.965219 37.25007)">(6-TG resistance / MMR function)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(596.16075 75.829924)">ProteinGym rows (single substitutions)</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(633.954 83.751729)">16,749 variants</text>
+   </g>
+   <g id="patch_30">
+    <path d="M 659.925 97.785113 
+Q 659.925 101.962889 659.925 105.358041 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 661.625 101.958041 
+L 659.925 105.358041 
+L 658.225 101.958041 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(640.641141 123.191524)">Excluded: 0</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(586.311797 131.113329)">duplicates collapsed: 0; unmatched to AM: 0</text>
+   </g>
+   <g id="patch_31">
+    <path d="M 659.925 145.146713 
+Q 659.925 149.324489 659.925 152.719641 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 661.625 149.319641 
+L 659.925 152.719641 
+L 658.225 149.319641 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(586.317469 170.553124)">Unique missense matched to AlphaMissense</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(609.573703 178.474929)">16,749 variants · 934 residues</text>
+   </g>
+   <g id="patch_32">
+    <path d="M 659.925 192.508313 
+Q 659.925 196.686089 659.925 200.081241 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 661.625 196.681241 
+L 659.925 200.081241 
+L 658.225 196.681241 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(616.790391 217.914724)">Residues with ≥5 variants</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(638.691047 225.836529)">934 residues</text>
+   </g>
+   <g id="patch_33">
+    <path d="M 659.925 239.869913 
+Q 659.925 244.047689 659.925 247.442841 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 661.625 244.042841 
+L 659.925 247.442841 
+L 658.225 244.042841 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(627.934594 261.315422)">Primary spatial set:</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(612.236391 269.237227)">≥5 variants and pLDDT ≥ 70</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(609.573703 277.159031)">14,838 variants · 829 residues</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #f47230" transform="translate(821.838281 28.127992)">PTEN · Matreyek 2021</text>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #f47230" transform="translate(792.764719 37.25007)">(VAMP-seq abundance) [secondary]</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(805.41075 75.829924)">ProteinGym rows (single substitutions)</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(845.303625 83.751729)">5,083 variants</text>
+   </g>
+   <g id="patch_34">
+    <path d="M 869.175 97.785113 
+Q 869.175 101.962889 869.175 105.358041 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 870.875 101.958041 
+L 869.175 105.358041 
+L 867.475 101.958041 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(849.891141 123.191524)">Excluded: 0</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(795.561797 131.113329)">duplicates collapsed: 0; unmatched to AM: 0</text>
+   </g>
+   <g id="patch_35">
+    <path d="M 869.175 145.146713 
+Q 869.175 149.324489 869.175 152.719641 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 870.875 149.319641 
+L 869.175 152.719641 
+L 867.475 149.319641 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(795.567469 170.553124)">Unique missense matched to AlphaMissense</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(820.923328 178.474929)">5,083 variants · 383 residues</text>
+   </g>
+   <g id="patch_36">
+    <path d="M 869.175 192.508313 
+Q 869.175 196.686089 869.175 200.081241 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 870.875 196.681241 
+L 869.175 200.081241 
+L 867.475 196.681241 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(826.040391 217.914724)">Residues with ≥5 variants</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(847.941047 225.836529)">360 residues</text>
+   </g>
+   <g id="patch_37">
+    <path d="M 869.175 239.869913 
+Q 869.175 244.047689 869.175 247.442841 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 870.875 244.042841 
+L 869.175 247.442841 
+L 867.475 244.042841 
+" style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(837.184594 261.315422)">Primary spatial set:</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(821.486391 269.237227)">≥5 variants and pLDDT ≥ 70</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(820.923328 277.159031)">3,939 variants · 283 residues</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="136.8" y="14.418516" transform="rotate(-0 136.8 14.418516)">Figure 8. Data filtering and inclusion flow per assay (all counts generated by the pipeline)</text>
+   </g>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="7.2" y="367.9335" transform="rotate(-0 7.2 367.9335)">Data: ProteinGym v1.3 (Notin et al. 2023) DMS; AlphaMissense (Cheng et al. 2023) via AlphaFold DB; AlphaFold DB v6 predicted models; UniProtKB.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p69b4f9b082">
+   <rect x="136.8" y="20.418516" width="837" height="288.288"/>
+  </clipPath>
+ </defs>
+</svg>

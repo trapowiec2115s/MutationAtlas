@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/molviewer.tsx","./src/components/ui.tsx","./src/lib/colors.ts","./src/lib/data.ts","./src/pages/compare.tsx","./src/pages/explorer.tsx","./src/pages/methods.tsx","./src/pages/overview.tsx","./src/pages/sources.tsx","./src/pages/statistics.tsx"],"version":"5.6.3"}
