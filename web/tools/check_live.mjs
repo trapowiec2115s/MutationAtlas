@@ -1,0 +1,14 @@
+import { chromium } from "@playwright/test";
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1500, height: 950 } });
+const errors = [];
+page.on("pageerror", (e) => errors.push(e.message));
+await page.goto("https://trapowiec2115s.github.io/MutationAtlas/#/overview", { waitUntil: "networkidle" });
+await page.getByText(/ρ = 0\.580/).first().waitFor({ timeout: 30000 });
+const rho = await page.getByText(/ρ = 0\.580/).first().isVisible();
+await page.goto("https://trapowiec2115s.github.io/MutationAtlas/#/explorer");
+await page.getByTestId("mol-viewer").locator("canvas").waitFor({ timeout: 30000 });
+await page.waitForTimeout(2500);
+await page.screenshot({ path: "../docs/screenshots/live_explorer.png" });
+console.log(JSON.stringify({ overviewRhoVisible: rho, canvas: true, pageErrors: errors }));
+await browser.close();

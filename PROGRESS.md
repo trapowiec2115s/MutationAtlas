@@ -18,6 +18,9 @@ Last updated: 2026-11-27
 - [x] Polish abstracts (5 lengths + regulation-compliant recommended version), every number checked programmatically.
 - [x] A0 poster (HTML source → PDF + 150 DPI PNG), presentation notes (3-min and 2-min), jury Q&A, LinkedIn drafts (PL/EN).
 - [x] Documentation set (README, README_PL, docs/*).
+- [x] Public repo https://github.com/trapowiec2115s/MutationAtlas created and pushed; topics set.
+- [x] GitHub Actions: `tests` (pytest + verify + lint/typecheck/build/Playwright) and `pages` succeeded on first push.
+- [x] GitHub Pages live at https://trapowiec2115s.github.io/MutationAtlas/; verified headlessly (`web/tools/check_live.mjs`): data loads, 3D canvas renders, no page errors.
 
 ## Decisions
 - Primary assay rule: functional readout with the most variants. PTEN abundance (Matreyek) is secondary.
